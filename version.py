@@ -1,0 +1,3 @@
+VERSION = "1.3.0"
+APP_NAME = "苏大校园网登录"
+APP_TITLE = f"{APP_NAME} v{VERSION}"

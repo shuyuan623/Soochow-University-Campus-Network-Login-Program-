@@ -1,0 +1,7 @@
+/config.json
+/data/
+__pycache__/
+/.venv/
+/.venv-build/
+/build/
+/dist/
